@@ -98,7 +98,7 @@ namespace Web.Controllers
                     var linkedGhUser = orgMembers.FirstOrDefault(u => u.Id == eu.GitHubId);
                     if (linkedGhUser == null)
                     {
-                        //await installationClient.Organization.Member.CreateOrganizationInvitation(orgLogin, new OrganizationInvitationRequest(eu.GitHubId.GetValueOrDefault()));
+                        await installationClient.Organization.Member.CreateOrganizationInvitation(orgLogin, new OrganizationInvitationRequest(eu.GitHubId.GetValueOrDefault()));
                     }
                 }
 
