@@ -3,7 +3,6 @@ using Web.Model;
 using Web.Services;
 using Microsoft.AspNetCore.Mvc;
 using Octokit;
-using System.Security.Cryptography;
 using System.Text;
 
 namespace Web.Controllers
@@ -40,9 +39,7 @@ namespace Web.Controllers
                 return new UnauthorizedResult();
             }
 
-            if (!CryptographicOperations.FixedTimeEquals(
-                    Encoding.UTF8.GetBytes(providedKey.FirstOrDefault() ?? string.Empty),
-                    Encoding.UTF8.GetBytes(_syncTriggerKey)))
+            if (!string.Equals(providedKey.FirstOrDefault(), _syncTriggerKey, StringComparison.Ordinal))
             {
                 return new UnauthorizedResult();
             }
