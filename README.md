@@ -63,7 +63,7 @@ The application secrets can be also passed in as [environment variables](https:/
     "ClientSecret": "<github_oauth_client_secret>"
   },
   "GitHubProvisioning": {
-    "AppId": <github_app_id>,
+    "AppId": "<github_app_id>",
     "ClientId": "<github_app_client_id>",
     "PrivateKey": "<base64_encoded_private_key>"
   },
