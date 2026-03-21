@@ -69,7 +69,8 @@ The application secrets can be also passed in as [environment variables](https:/
   },
   "ExemptUsers": [
     "<Case_Sensitive_List_Of_Users>"
-  ]
+  ],
+  "SyncTriggerKey": "<secret_key_to_trigger_sync>"
 }
 ```
 
